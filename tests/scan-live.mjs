@@ -1,0 +1,20 @@
+// Live scan of a fresh pump.fun token picked from DexScreener's latest profiles. Needs network.
+import { scanChain, fetchMetadata } from "../core/scan/chain.js";
+import { scanMarket, scanRug, dexscreener } from "../core/scan/market.js";
+import { scanWebsite } from "../core/scan/osint/website.js";
+import { scanTwitter } from "../core/scan/osint/twitter.js";
+const list = await dexscreener.getJson(dexscreener.DEX + "/token-profiles/latest/v1", 5000);
+const p = list.find(x => x.chainId === "solana" && /pump$/.test(x.tokenAddress)) || list.find(x => x.chainId === "solana");
+console.log("token", p.tokenAddress, (p.description || "").slice(0, 60));
+let t = Date.now(); const meta = await fetchMetadata(p.tokenAddress); console.log("metadata", Date.now() - t, "ms", meta);
+t = Date.now(); const [chain, market, rug] = await Promise.all([scanChain(p.tokenAddress, { budget: 2500 }), scanMarket(p.tokenAddress), scanRug(p.tokenAddress)]);
+console.log("stage1", Date.now() - t, "ms");
+console.log("chain", JSON.stringify(chain));
+console.log("market", JSON.stringify({ ...market, socials: market.socials }).slice(0, 400));
+console.log("rug", JSON.stringify(rug).slice(0, 300));
+const site = market.socials?.website || (p.links || []).find(l => l.label === "Website")?.url;
+const tw = market.socials?.twitter || (p.links || []).find(l => l.type === "twitter")?.url;
+t = Date.now(); const [w, x] = await Promise.all([site ? scanWebsite(site) : null, tw ? scanTwitter(tw, { name: meta?.name, symbol: meta?.symbol }) : null]);
+console.log("stage2", Date.now() - t, "ms");
+console.log("website", JSON.stringify(w)?.slice(0, 500));
+console.log("twitter", JSON.stringify(x)?.slice(0, 500));

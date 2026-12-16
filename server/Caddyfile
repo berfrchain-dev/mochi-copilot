@@ -1,0 +1,13 @@
+{$DOMAIN} {
+	encode gzip
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		X-Content-Type-Options nosniff
+		-Server
+	}
+	# the access log stays off: the RPC key travels in the query string
+	reverse_proxy server:8080 {
+		health_uri /readyz
+		health_interval 10s
+	}
+}

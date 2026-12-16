@@ -1,0 +1,30 @@
+{
+  "name": "jimo-copilot",
+  "version": "0.1.0",
+  "description": "A local-first, read-only desktop copilot for Solana memecoin traders: scores the new pairs on screen and learns from how the market grades its calls.",
+  "type": "module",
+  "main": "app/main.cjs",
+  "scripts": {
+    "start": "node scripts/start.mjs",
+    "core": "node core/index.js",
+    "build:chart": "node scripts/build-chart.mjs",
+    "test": "node tests/run.mjs",
+    "test:live": "node tests/scan-live.mjs && node tests/outcome-smoke.mjs",
+    "test:unit": "node tests/run.mjs unit eyes golden",
+    "test:fixtures": "node tests/capture-fixtures.mjs 3",
+    "setup:engine": "node scripts/setup-engine.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.131.0",
+    "tesseract.js": "^7.0.0",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "esbuild": "^0.28.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "recharts": "^2.15.4"
+  },
+  "license": "MIT"
+}

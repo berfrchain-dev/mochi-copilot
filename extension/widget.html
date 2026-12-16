@@ -1,0 +1,18 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Jimo</title>
+<style>
+  html, body { margin: 0; height: 100%; background: transparent; overflow: hidden; }
+  iframe { border: 0; width: 100%; height: 100%; display: block; background: transparent; }
+  .down { position: absolute; inset: 0; display: none; align-items: center; justify-content: center; text-align: center; color: #ece8f6; font: 13px/1.4 system-ui, sans-serif; background: rgba(16,12,28,.92); border-radius: 16px; padding: 16px; }
+  .down.show { display: flex; }
+</style>
+</head>
+<body>
+<iframe id="app" src="http://127.0.0.1:8787/?overlay=1&embed=1" allow="clipboard-write"></iframe>
+<div class="down" id="down">Jimo core is not running.<br>In the project: <b>npm start</b> or <b>npm run core</b></div>
+<script src="widget.js"></script>
+</body>
+</html>

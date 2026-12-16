@@ -1,0 +1,801 @@
+{
+ "token": {
+  "mint": "2tR8yiFtdZKWsfo66uoQa2jF1znYaA3XKMxrTQ3dPkcm",
+  "feed": "axiom",
+  "description": "$LAMBO FUELED BY MEMES, POWERED BY $PEPE 🐸🏎️\n\nHOLD $LAMBO \nEARN $PEPE \n\nWEN LAMBO?",
+  "feeds": [
+   "axiom"
+  ],
+  "socials": {},
+  "creator": "Exym3PM8Vq1yH9qpH5dDa96ei3uVzNdmWLdWurRZUDSb",
+  "name": "WEN LAMBO",
+  "symbol": "LAMBO",
+  "image": "https://cdn.dexscreener.com/cms/images/PbyetEsVMOOA6_fX?width=800&height=800&quality=95&format=auto",
+  "launchpad": "stonkfun",
+  "platform": "other"
+ },
+ "stage": 2,
+ "verdicts": [
+  {
+   "action": "ape_small",
+   "label": "SMALL APE",
+   "confidence": 0.2672225608208936,
+   "apeMass": 0.4208955400273686,
+   "policy": [
+    0.23748930611902605,
+    0.2347261295252478,
+    0.2672225608208936,
+    0.2605620035348325
+   ],
+   "recall": {
+    "lasting": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "fresh": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "refused": false,
+   "source": "engine",
+   "reasons": [
+    "meta: animal"
+   ],
+   "stage": 0
+  },
+  {
+   "action": "skip",
+   "label": "SKIP",
+   "confidence": 0.30959081294786683,
+   "apeMass": 0.37105918118222087,
+   "policy": [
+    0.30959081294786683,
+    0.22668411556330714,
+    0.23166472576651292,
+    0.23206034572231313
+   ],
+   "recall": {
+    "lasting": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "fresh": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "refused": false,
+   "source": "engine",
+   "reasons": [
+    "playbook: WATCH · dip 2d · conviction 42",
+    "narrative alive",
+    "risk: volume looks thin or bot-fed (small sample, unconfirmed)",
+    "risk: -30% on the day, $6k volume",
+    "tier: trencher",
+    "meta: animal",
+    "paired in PEPE on stonkfun",
+    "volume fake 13: 277 insider wallets",
+    "5m: 0 buys / 2 sells",
+    "5m: 2 traders, net buyers ?",
+    "top holders 31%",
+    "chain read still running",
+    "mcap $20k",
+    "liq $13k"
+   ],
+   "stage": 1
+  },
+  {
+   "action": "skip",
+   "label": "SKIP",
+   "confidence": 0.346091982246137,
+   "apeMass": 0.3561296787582334,
+   "policy": [
+    0.346091982246137,
+    0.19088622280388381,
+    0.2672302904793643,
+    0.19579150447061486
+   ],
+   "recall": {
+    "lasting": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "fresh": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "refused": false,
+   "source": "engine",
+   "reasons": [
+    "playbook: WATCH · dip 2d · conviction 49",
+    "narrative alive",
+    "55% pay to get in",
+    "risk: -30% on the day, $6k volume",
+    "tier: trencher",
+    "meta: animal",
+    "paired in PEPE on stonkfun",
+    "volume mixed 48: 277 insider wallets",
+    "fees at launch 0.0072 SOL / 58 tx: 55% pay priority or tip",
+    "mature: launch metrics are history, holder map rules",
+    "early buyers still hold 83% of their buy (11/16 wallets in)",
+    "4 linked clusters (277 wallets) hold 25%",
+    "dev in top holders",
+    "152 holders (on-chain)"
+   ],
+   "stage": 2
+  }
+ ],
+ "priority": 4,
+ "quiet": false,
+ "narrative": {
+  "score": 0.6700000000000002,
+  "meta": "animal",
+  "flags": {
+   "copycat": false,
+   "derivative": false,
+   "spammy": false,
+   "lowEffort": false,
+   "thesis": false,
+   "mismatch": false
+  },
+  "reasons": [
+   "meta: animal"
+  ]
+ },
+ "verdict": {
+  "action": "skip",
+  "label": "SKIP",
+  "confidence": 0.346091982246137,
+  "apeMass": 0.3561296787582334,
+  "policy": [
+   0.346091982246137,
+   0.19088622280388381,
+   0.2672302904793643,
+   0.19579150447061486
+  ],
+  "recall": {
+   "lasting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "fresh": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "refused": false,
+  "source": "engine",
+  "reasons": [
+   "playbook: WATCH · dip 2d · conviction 49",
+   "narrative alive",
+   "55% pay to get in",
+   "risk: -30% on the day, $6k volume",
+   "tier: trencher",
+   "meta: animal",
+   "paired in PEPE on stonkfun",
+   "volume mixed 48: 277 insider wallets",
+   "fees at launch 0.0072 SOL / 58 tx: 55% pay priority or tip",
+   "mature: launch metrics are history, holder map rules",
+   "early buyers still hold 83% of their buy (11/16 wallets in)",
+   "4 linked clusters (277 wallets) hold 25%",
+   "dev in top holders",
+   "152 holders (on-chain)"
+  ],
+  "stage": 2
+ },
+ "waveInfo": {
+  "count": 1,
+  "role": "alone",
+  "runner": null,
+  "first": null,
+  "clones": []
+ },
+ "jup": {
+  "ok": true,
+  "mint": "2tR8yiFtdZKWsfo66uoQa2jF1znYaA3XKMxrTQ3dPkcm",
+  "name": "WEN LAMBO",
+  "symbol": "LAMBO",
+  "icon": "https://gateway.irys.xyz/4qtXFryUZ9ZMSA3P1LgTbDho7tW96YwtU4o511zetaDo",
+  "holders": 135,
+  "mcapUsd": 21079.431343709646,
+  "liquidityUsd": 6523.719831894482,
+  "priceUsd": 0.00002107948910553037,
+  "dev": "Exym3PM8Vq1yH9qpH5dDa96ei3uVzNdmWLdWurRZUDSb",
+  "devMints": 1,
+  "devMigrations": 1,
+  "mintAuthorityDisabled": true,
+  "freezeAuthorityDisabled": true,
+  "topHoldersPct": 30.953401451875045,
+  "launchpad": "stonkfun",
+  "tokenProgram": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "tags": [
+   "unknown",
+   "token-2022"
+  ],
+  "organicScore": 0,
+  "organicLabel": "low",
+  "twitter": null,
+  "website": null,
+  "flow5m": {
+   "buys": 5,
+   "sells": 3,
+   "traders": 2,
+   "netBuyers": null,
+   "holderChange": -0.7352941176470588,
+   "buyVolume": 182.101327260753,
+   "sellVolume": 86.90243492796782,
+   "priceChange": 8.728456399774297
+  },
+  "flow1h": {
+   "buys": 11,
+   "sells": 3,
+   "traders": 10,
+   "netBuyers": 8,
+   "priceChange": 50.002719517102655
+  },
+  "day": {
+   "priceChange": -24.275715126226057,
+   "holderChange": -21.965317919075144,
+   "volumeUsd": 6288.9895966359645,
+   "traders": 63,
+   "netBuyers": 17
+  },
+  "verified": false
+ },
+ "jupStale": false,
+ "wave": 0,
+ "priceAtVerdict": 0.0000202,
+ "mcapAtVerdict": 20201,
+ "chain": {
+  "ok": true,
+  "rpc": "private",
+  "mintRenounced": true,
+  "freezeRevoked": true,
+  "supply": 999997259.809266,
+  "decimals": 6,
+  "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "tokenMetadata": {
+   "name": "WEN LAMBO",
+   "symbol": "LAMBO",
+   "uri": "https://gateway.irys.xyz/9NeWuNBJhzEC3JXaeNp7mCsauJRYUqBi8J1S5tWqZToS"
+  },
+  "top10Pct": 43.90697509141571,
+  "topHolderPct": 6.724733593164956,
+  "poolPct": 31.083410159076102,
+  "reachedCreation": true,
+  "txCount": 105,
+  "firstSeen": 1791389372000,
+  "secondsTo100": 45557,
+  "busy": false,
+  "sampleWindow": "launch",
+  "firstSigner": "H5TmgrvG7jkk1QDunHQUoqVsFi5BhEVcjmmt3AMSWNcQ",
+  "sampled": 58,
+  "noise": 47,
+  "fees": {
+   "window": "launch",
+   "sol": 0.0072,
+   "perTx": 0.0001237136724137931,
+   "payingPct": 55,
+   "tipPct": 3,
+   "volumeSol": 18.5,
+   "perVolumePct": 0,
+   "sampled": 58
+  },
+  "uniqueBuyers": 16,
+  "earlyBuyers": {
+   "H5TmgrvG7jkk1QDunHQUoqVsFi5BhEVcjmmt3AMSWNcQ": 975251.251986,
+   "6wMH6tcMKW6mk6P1qFwvsmPLvJAgsaKdUARjmbarrfrV": 44089.683443,
+   "9E9huBYkM55SQ7baAxARaSw6q2jBLCJt2qQfCXf3Et76": 2918632.210561,
+   "Cu9NciaqwLr5NKv8JpxVLSzZsJgnxXVHoLz5yXwaFvta": 16822856.959294,
+   "5KXDF6QnqhBj72hDtJNkkpFaQVUfbFXNybMsp3DiK6tD": 7461196.310698,
+   "BE5BksBaRjqYQvXQ99vVE2EevVZZ6dVoJY52Rdf5TcHm": 709803.52138,
+   "fpTCsvTSW4C8V64qVRFf5a3WQuDo9FhcWFmxq3LqjSy": 16667934.411994,
+   "E9F2PYwEiP7ogW213FTYJizZ7qGwrr9rSwL7TN7r5TW7": 6064975.644326,
+   "FUNDduJTA7XcckKHKfAoEnnhuSud2JUCUZv6opWEjrBU": 5999.880754,
+   "7nW67YpWyTD4YfoXe6j1oD5QRkocPpMVzCqq5bHTryg9": 11190073.446552,
+   "m9EUCqgQyLb3hviT1omidmMVqimbsj3DTgfDMLiDcFc": 1995772.55596,
+   "6Eczb2KNXUMP4ZmyirP1uH9aVfAXMiwmzPMDXCBZhcCZ": 10393003.392241,
+   "76hWzLzsgH2HxE5YDoaitmjkfaTuqA4iE6EDQbuogV3N": 14551433.366558,
+   "AYg3V4sY7dyz2B95DoJwJAqGatWzuvS7ZNnjarS7FSW4": 13644043.880636,
+   "GkqQNMn3JtHtkXDDyv7QQtuBb3XKgpiMkKUNRiVr5wUm": 12834243.247406,
+   "76jHMx5sWEiaMbszUuYAX8WpyrnMMNdPcDcBUERucHx6": 541336.300367
+  },
+  "buyRatio": 0.5849056603773585,
+  "bundlePct": 19.35483870967742,
+  "sniperPct": 24.1584235037383,
+  "devPct": 0,
+  "lpSafe": true
+ },
+ "market": {
+  "ok": true,
+  "listed": true,
+  "dexId": "raydium",
+  "pairAddress": "Gao5UwkVC9UB9xPwvbcKPhCPuGqRC5wqJSfo2xmY9DQj",
+  "url": "https://dexscreener.com/solana/gao5uwkvc9ub9xpwvbckphcpugqrc5wqjsfo2xmy9dqj",
+  "quoteSymbol": "PEPE",
+  "quoteAddress": "PEPEqnuuCDbBC89p1u9vpnP1KQ2oj1xTcQBsjt9X55m",
+  "name": "WEN LAMBO",
+  "symbol": "LAMBO",
+  "priceUsd": 0.0000202,
+  "priceNative": 5.03574,
+  "mcapUsd": 20201,
+  "liquidityUsd": 12777.84,
+  "volume5mUsd": 10.54,
+  "volume1hUsd": 1214.5,
+  "volume6hUsd": 1684.81,
+  "volume24hUsd": 6174.8,
+  "change5mPct": -1.01,
+  "change1hPct": 40.13,
+  "change6hPct": 20.71,
+  "change24hPct": -30.09,
+  "buys5m": 0,
+  "sells5m": 2,
+  "buys1h": 8,
+  "sells1h": 3,
+  "buys24h": 32,
+  "sells24h": 74,
+  "ageSeconds": 174674.347,
+  "holders": 152,
+  "socials": {},
+  "imageUrl": "https://cdn.dexscreener.com/cms/images/PbyetEsVMOOA6_fX?width=800&height=800&quality=95&format=auto"
+ },
+ "rug": {
+  "ok": true,
+  "score": 1,
+  "scoreNormalised": 1,
+  "lpLockedPct": 100,
+  "risks": [],
+  "danger": [],
+  "creator": null,
+  "creatorBalanceSol": 0,
+  "creatorTokens": null,
+  "holders": 599,
+  "insiders": 277,
+  "rugged": false,
+  "topHolders": [
+   {
+    "address": "JAC3Vg4pvkG2KkrZbqmJu2NoT9k8uFHMYfY9YXsHxQST",
+    "owner": "GpMZbSM2GgvTKHJirzeGfMFoaZ8UR2X7F4v8vHTvxFbL",
+    "pct": 31.627279400017557,
+    "insider": false
+   },
+   {
+    "address": "Ajf844xVhXcpo1Gwbw9T9VvhdyRAazjb2UCg9zmqhPD4",
+    "owner": "6911uTH8q1pXLBuDKFjrxUySGDuneWo1wFfT9GfxaSAj",
+    "pct": 4.6344570682963155,
+    "insider": false
+   },
+   {
+    "address": "8U3K75nte5YFuPiqbJR2rhKYVzUhkQXkT1ZaABqf7B9c",
+    "owner": "6JzjpwjGDwz5xyB5m1ZbtgCdtR5KuUAyoXumD3uRdCKL",
+    "pct": 4.213142815814905,
+    "insider": false
+   },
+   {
+    "address": "DupXHsiorM5cK4L3TrED1qiB2tZ4W6gJKJ8hL7pVJujt",
+    "owner": "CoyT9AVLYwFANnPK8LAoQiaDGbaj2KvtdvGy9uQefhdW",
+    "pct": 3.2333421609742294,
+    "insider": false
+   },
+   {
+    "address": "7to6udxnMtwMXZJPrjogwWWbBjdBUdyTe9xDc3UnQLXp",
+    "owner": "Cu9NciaqwLr5NKv8JpxVLSzZsJgnxXVHoLz5yXwaFvta",
+    "pct": 2.8721018757669468,
+    "insider": false
+   },
+   {
+    "address": "2fm83WBHsTRSGRZgX3YxK1tKE1ZprAiwAS6z5FumTHZu",
+    "owner": "Cfatuq2pJ8ZCzhkFE997sTEsSLpevTfE32qMRvJxh4B5",
+    "pct": 2.7806742215777365,
+    "insider": false
+   },
+   {
+    "address": "GTtnfjchsvF6WFU6NHwbL2CNt2XAnhJhm7939TtjhSVj",
+    "owner": "DNEZYWcqJs9zas47NJuYmp4zraPNAAaTk8uVUqSFzqEj",
+    "pct": 2.6923252286413444,
+    "insider": false
+   },
+   {
+    "address": "3QfR3TvkuTdCeiPs1kJeb2MEEMJRFAScfp85zpzFowcS",
+    "owner": "9gJfv88Ctnin7PLi88neYMtPGQ5ysgxCpW943KrvayJc",
+    "pct": 2.5341161464530835,
+    "insider": false
+   },
+   {
+    "address": "H6om2c8gkMi9c71sWE8ru5CdyzXgnWrXcSX3JJJqsC46",
+    "owner": "Exym3PM8Vq1yH9qpH5dDa96ei3uVzNdmWLdWurRZUDSb",
+    "pct": 2.49453895849254,
+    "insider": false
+   },
+   {
+    "address": "FLevByB5i36NjsfC8tGkZU9WTtPiZrdZrW2TyMLRfEiY",
+    "owner": "8crcNZ6wWdZfXCDEZCMcrreysSgB19zH93FWGrXi4deE",
+    "pct": 2.4788956276468292,
+    "insider": false
+   },
+   {
+    "address": "3VEWebigGrEVrkGD8hYFJ8RRG7x2gybuA4J3gDGFCGFu",
+    "owner": "6f4Fw786KiJfb5Z4zaxbP5ANyrkXrb6m6UAJhzPYUzJa",
+    "pct": 2.325595831643649,
+    "insider": false
+   },
+   {
+    "address": "KhteemVeqRgDvCJpzLYqMXFoe64FcfZsJznpYNyNzVK",
+    "owner": "3pCdgi5jbuTLs3CG43uqX58yLxzbBmFHZjjQnX3JT2KX",
+    "pct": 1.6593828712539678,
+    "insider": false
+   },
+   {
+    "address": "CyUBLe3tz5Qq8c7n3m6bTu4R6aAUewma2Ddr7AgHEJmL",
+    "owner": "tEVMAMn3x7nK2k8nWtVdzffJAsceufscr59QxVT89m2",
+    "pct": 1.5975328355249734,
+    "insider": false
+   },
+   {
+    "address": "ARXZJ3ijpfptGW7Z3Bj8D1KMeEckiJridejB28ypYC6w",
+    "owner": "GiD2Qa4DA4wPjeJVvseEpDijZAJMV6XdXWH4SnGbXfa1",
+    "pct": 1.4178062593769745,
+    "insider": false
+   },
+   {
+    "address": "9A7MeM8VkHfvDRwk53JRkiPR8zDQB4mo39pnEbJVEdWZ",
+    "owner": "yeADd8sKqFVmYWndiBDoGzKV7t8v3ghNCsUCMqtCTx2",
+    "pct": 1.3912180661007536,
+    "insider": false
+   },
+   {
+    "address": "3E4KXcNF5yLgALKUawvdDw3J9qPEDfuhfJZds5NxHkVM",
+    "owner": "765zJo5X6ytFVBiFcLmW7tac2T5ZKSZPKA2uSW42tRk8",
+    "pct": 1.3375403262038081,
+    "insider": false
+   },
+   {
+    "address": "B9beNaXpQMTPKRMy4x5sVkXR4eCya66QsysAyF3cvjAi",
+    "owner": "miaXXCJNPXU4Q1DFBqAf59FntUsmRWxsyU28Svuvx78",
+    "pct": 1.3038666492243107,
+    "insider": false
+   },
+   {
+    "address": "FFujex7aZ9V1jthbG19Bcz4pyBkauiquFvxSdtRMQXBs",
+    "owner": "76hWzLzsgH2HxE5YDoaitmjkfaTuqA4iE6EDQbuogV3N",
+    "pct": 1.2813262823524063,
+    "insider": false
+   },
+   {
+    "address": "29AFrUDSN6kASAHD24Ak6QS3SyZ14iV31B7ma6vLsohb",
+    "owner": "xdzjH6qPBbogQAjnnmXexmZLXtQkpHbHBrXip98w5Cf",
+    "pct": 1.2345761748821948,
+    "insider": false
+   },
+   {
+    "address": "CRo3zQ4dj6mL8XQhfHbwcheuxuQ8tXpXac3MBoYpUysS",
+    "owner": "AYg3V4sY7dyz2B95DoJwJAqGatWzuvS7ZNnjarS7FSW4",
+    "pct": 1.1885688612607803,
+    "insider": false
+   }
+  ],
+  "insiderNetworks": [
+   {
+    "id": "ancient-black-cougar",
+    "size": 265,
+    "type": "transfer",
+    "tokenAmount": 128794689100392,
+    "currentHolding": 105922115471520,
+    "activeAccounts": 265
+   },
+   {
+    "id": "bright-black-gecko",
+    "size": 4,
+    "type": "transfer",
+    "tokenAmount": 109777776000000,
+    "currentHolding": 109777776000000,
+    "activeAccounts": 4
+   },
+   {
+    "id": "naughty-mint-prawn",
+    "size": 4,
+    "type": "transfer",
+    "tokenAmount": 15692942871854,
+    "currentHolding": 15692942871854,
+    "activeAccounts": 4
+   },
+   {
+    "id": "bright-beige-gecko",
+    "size": 4,
+    "type": "transfer",
+    "tokenAmount": 14453425569175,
+    "currentHolding": 14453425569175,
+    "activeAccounts": 4
+   }
+  ],
+  "knownAccounts": {
+   "4n1hqRktaXAyQ7tpvj2GtJqDYRhCtqLc9Yaptvv87MPr": {
+    "name": "Printr Stake Pool",
+    "type": "LOCKER"
+   },
+   "8b43tZ1cZjKYGxYxk1kxPy5JyuQruempH9WFQ4w3KxFh": {
+    "name": "Meteora DLMM Pool",
+    "type": "AMM"
+   },
+   "9TdVn3xDuLm9y4ggXUUMoCEEJCnciRJ7yXknzde3b7bf": {
+    "name": "Meteora DAMM v2 Pool",
+    "type": "AMM"
+   },
+   "A7Lf1ewfDhphpZMFYiHVrHxQUKnM2BGiN8P1qG4NUbz": {
+    "name": "Meteora DAMM v2 Position",
+    "type": "AMM"
+   },
+   "AQR7NJXL81KrjSuFgHpsAQW6CKfzMFxoMiYuxhgKhXyy": {
+    "name": "Meteora DAMM v2 Position",
+    "type": "AMM"
+   },
+   "FXEnfJwP1stvUD37o7f3vSMMHhuHxcKht8K3ERW4KY5e": {
+    "name": "Meteora DLMM Pool",
+    "type": "AMM"
+   },
+   "GMyp7rVQfez1WayEfHCg4VpKDyuQJfKRf9DmbeibQv2P": {
+    "name": "Meteora DLMM Pool",
+    "type": "AMM"
+   },
+   "GpMZbSM2GgvTKHJirzeGfMFoaZ8UR2X7F4v8vHTvxFbL": {
+    "name": "Raydium CPMM Pool",
+    "type": "AMM"
+   },
+   "HB8nF5KJpa1YZboSVNZ7kQ7MQxLrw5aaCi9xxRB42Pc5": {
+    "name": "Meteora DAMM v2 Position",
+    "type": "AMM"
+   },
+   "hfTPhxg7gDMZcXUWZE2dbqhex8vHtWhg55HgNgYZVfW": {
+    "name": "Meteora DAMM v2 Pool",
+    "type": "AMM"
+   }
+  },
+  "launchpad": "unknown",
+  "liquidityUsd": 12970.142009873496
+ },
+ "organic": {
+  "score": 0.4775191043639422,
+  "label": "mixed",
+  "riskPlay": false,
+  "notes": [
+   "277 insider wallets"
+  ],
+  "parts": [
+   [
+    "jupiter organic",
+    0
+   ],
+   [
+    "distinct launch buyers",
+    46
+   ],
+   [
+    "trades per trader",
+    40
+   ],
+   [
+    "bundle",
+    81
+   ],
+   [
+    "snipers",
+    76
+   ],
+   [
+    "fees paid",
+    92
+   ],
+   [
+    "insider wallets",
+    0
+   ]
+  ],
+  "traders5m": 2,
+  "netBuyers5m": null
+ },
+ "entry": {
+  "mcZone": {
+   "lo": 15151,
+   "hi": 17171,
+   "what": "pullback zone"
+  },
+  "zoneText": "pullback zone $15k-$17k mc",
+  "chart": {
+   "phase": "stretched",
+   "why": "+40% in 1h"
+  },
+  "chartPhase": "stretched",
+  "lore": {
+   "text": "$LAMBO FUELED BY MEMES, POWERED BY $PEPE 🐸🏎️ HOLD $LAMBO EARN $PEPE WEN LAMBO?",
+   "score": 54
+  },
+  "whyLine": "no good hand in yet",
+  "flipLine": "a pullback holding with net buyers and no linked wallet selling · pullback zone $15k-$17k mc",
+  "headline": "WATCH · stretched · 49",
+  "phase": "dip",
+  "call": "WATCH",
+  "size": "none",
+  "tier": "trencher",
+  "bonded": true,
+  "established": true,
+  "held": false,
+  "rr": null,
+  "site": null,
+  "research": null,
+  "conviction": 0.49,
+  "evidence": 1,
+  "confluence": 0,
+  "good": 0,
+  "bad": 0,
+  "names": [],
+  "edge": {
+   "narrative": 0.67,
+   "volume": 0.48,
+   "fees": 0.55,
+   "structure": 0.38,
+   "demand": 0.5,
+   "people": 0.5
+  },
+  "why": [
+   "narrative alive",
+   "55% pay to get in"
+  ],
+  "risks": [
+   "-30% on the day, $6k volume"
+  ],
+  "stop": [],
+  "plan": null,
+  "dipFrom": null,
+  "ageMin": 2911
+ },
+ "gmgn": {
+  "ok": false,
+  "error": "no key"
+ },
+ "liveHolders": {
+  "holders": 152,
+  "accounts": 599,
+  "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "source": "on-chain"
+ },
+ "dev": {
+  "ok": true,
+  "creator": "Exym3PM8Vq1yH9qpH5dDa96ei3uVzNdmWLdWurRZUDSb",
+  "balanceSol": 0.70233262,
+  "txCount": 9,
+  "exhausted": true,
+  "oldestSeenAt": 1791399999000,
+  "newestAt": 1791434583000,
+  "ageDays": 0.40640891203703705,
+  "activeDays": 0.40640891203703705,
+  "sampled": 9,
+  "launchesInSample": 0,
+  "launchRate": 0
+ },
+ "osint": {
+  "website": {
+   "ok": false,
+   "has": false
+  },
+  "twitter": {
+   "ok": false,
+   "has": false
+  },
+  "github": {
+   "ok": false,
+   "has": false
+  }
+ },
+ "holders": {
+  "ok": true,
+  "mature": true,
+  "poolPct": 31.627279400017557,
+  "top10Pct": 44.25623211973717,
+  "topHolderPct": 6.778225332600712,
+  "insiderTopPct": 0,
+  "devInTop": true,
+  "topHolders": [
+   {
+    "owner": "6911uTH8q1pXLBuDKFjrxUySGDuneWo1wFfT9GfxaSAj",
+    "pct": 6.8,
+    "insider": false,
+    "early": false,
+    "dev": false
+   },
+   {
+    "owner": "6JzjpwjGDwz5xyB5m1ZbtgCdtR5KuUAyoXumD3uRdCKL",
+    "pct": 6.2,
+    "insider": false,
+    "early": false,
+    "dev": false
+   },
+   {
+    "owner": "CoyT9AVLYwFANnPK8LAoQiaDGbaj2KvtdvGy9uQefhdW",
+    "pct": 4.7,
+    "insider": false,
+    "early": false,
+    "dev": false
+   },
+   {
+    "owner": "Cu9NciaqwLr5NKv8JpxVLSzZsJgnxXVHoLz5yXwaFvta",
+    "pct": 4.2,
+    "insider": false,
+    "early": true,
+    "dev": false
+   },
+   {
+    "owner": "Cfatuq2pJ8ZCzhkFE997sTEsSLpevTfE32qMRvJxh4B5",
+    "pct": 4.1,
+    "insider": false,
+    "early": false,
+    "dev": false
+   },
+   {
+    "owner": "DNEZYWcqJs9zas47NJuYmp4zraPNAAaTk8uVUqSFzqEj",
+    "pct": 3.9,
+    "insider": false,
+    "early": false,
+    "dev": false
+   },
+   {
+    "owner": "9gJfv88Ctnin7PLi88neYMtPGQ5ysgxCpW943KrvayJc",
+    "pct": 3.7,
+    "insider": false,
+    "early": false,
+    "dev": false
+   },
+   {
+    "owner": "Exym3PM8Vq1yH9qpH5dDa96ei3uVzNdmWLdWurRZUDSb",
+    "pct": 3.6,
+    "insider": false,
+    "early": false,
+    "dev": true
+   },
+   {
+    "owner": "8crcNZ6wWdZfXCDEZCMcrreysSgB19zH93FWGrXi4deE",
+    "pct": 3.6,
+    "insider": false,
+    "early": false,
+    "dev": false
+   },
+   {
+    "owner": "6f4Fw786KiJfb5Z4zaxbP5ANyrkXrb6m6UAJhzPYUzJa",
+    "pct": 3.4,
+    "insider": false,
+    "early": false,
+    "dev": false
+   }
+  ],
+  "clusters": {
+   "count": 4,
+   "wallets": 277,
+   "activeWallets": 277,
+   "supplyPct": 24.58469335800384,
+   "soldPct": 8.511712159299156
+  },
+  "early": {
+   "stillInPct": 82.67739150385327,
+   "walletsIn": 11,
+   "walletsChecked": 16
+  }
+ },
+ "done": true
+}

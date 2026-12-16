@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jimo copilot</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&family=Chakra+Petch:wght@600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="free" class="free hidden">
+  <div id="friends" class="fpanel hit" aria-label="Track friends">
+    <div class="fp-h"><span class="fp-t">TRACK FRIENDS</span><span class="fp-live" id="fp-live">…</span><button class="fp-x" id="fp-x" title="Close">✕</button></div>
+    <div class="fp-list" id="fp-list"></div>
+    <form class="fp-add" id="fp-add" autocomplete="off">
+      <div class="fp-sub" id="fp-sub">ADD A FRIEND</div>
+      <input name="friend" placeholder="Friend's name" maxlength="24" spellcheck="false">
+      <input name="address" placeholder="Wallet address" spellcheck="false">
+      <div class="fp-mc"><span class="fp-l">MCAP</span><button type="button" data-band="any" class="on">ANY</button><button type="button" data-band="small">&lt;100K</button><button type="button" data-band="mid">100K–1M</button><button type="button" data-band="big">1M+</button></div>
+      <div class="fp-range"><input name="mcapMin" placeholder="min (10k)" spellcheck="false"><span>to</span><input name="mcapMax" placeholder="max (1m)" spellcheck="false"></div>
+      <div class="fp-btns"><button type="button" class="fp-cancel" id="fp-cancel" hidden>CANCEL</button><button type="submit" class="fp-go" id="fp-go">ADD FRIEND</button></div>
+      <div class="fp-err" id="fp-err"></div>
+    </form>
+  </div>
+  <div id="palette" class="palette hit">
+    <div class="who">Jimo</div>
+    <div class="pneeds">
+      <div class="pn" data-need="hunger" title="Food: a hardscan is a meal, a research brief a bite, a right call a treat"><span>🍖</span><i><b></b></i></div>
+      <div class="pn" data-need="thirst" title="Water: every card you hover is a sip, a token page you open a gulp"><span>💧</span><i><b></b></i></div>
+      <div class="pn" data-need="fatigue" title="Rest: asleep, fresh memory becomes lasting"><span>😴</span><i><b></b></i></div>
+      <div class="pn" data-need="boredom" title="Play: 👍 👎 on a call, the chat, a pet, a battle"><span>🎮</span><i><b></b></i></div>
+    </div>
+    <input id="fask" placeholder="Ask Jimo… (Enter)" spellcheck="false">
+    <div class="quick">
+      <button id="fq-hardscan">🧪 Hardscan</button><button id="fq-friends" title="Track friends: a call when a friend buys">🤝</button><button id="fq-stroke" title="Pet Jimo">🤚</button><button id="fq-sleep" title="Sleep / wake">😴</button><button id="btn-free-panel" title="The full panel: cards, tape, advice, profile, settings">▦ Panel</button>
+    </div>
+    <div class="fmodes" id="fmodes" title="Which tiers Jimo makes calls in (the same switch as on the panel). None on = no calls.">
+      <span class="fml">calls in</span><button data-mode="modeTrencher" title="Trench: on the curve, or bonded under $50k">Trench</button><button data-mode="modeMidcap" title="Mid: bonded, $50k to $1M">Mid</button><button data-mode="modeLargecap" title="Large: above $1M">Large</button>
+    </div>
+    <label class="ftrade" title="Jimo watches only the token page you have open: no calls, no scouting, no takes on hovers. Only that token's alerts."><input type="checkbox" id="ftrade"> Trade mode: only the open token</label>
+    <div class="fhist">
+      <div id="fhist-filters" class="fhf"><button data-f="all" class="on">all</button><button data-f="alert">alerts</button><button data-f="call">calls</button><button data-f="take">takes</button><button data-f="friend" class="ff" title="Your tracked friends' buys and sells">🤝 friends<i class="fbadge" hidden></i></button><button data-f="wallets" class="ff fw" title="Wallet Discovery: the good wallets Jimo found on the tokens it watched (high PnL and win rate), and the ones it flagged">🔎 wallets<i class="fbadge" hidden></i></button></div>
+      <div id="fhistory" class="fhl"></div>
+    </div>
+  </div>
+  <div id="fhard" class="fhard hit hidden"></div>
+  <div id="fbubble" class="fbubble hit"></div>
+  <div id="free-pet" class="free-pet"><div class="pet-ring" id="pet-ring"><button class="hit" data-ring="feeling" title="Feeling: should I enter this token?">🔮</button><button class="hit" data-ring="hardscan" title="Hardscan the open token">🧪</button><button class="hit" data-ring="volume" title="Solana's meme volume today">📊</button><button class="hit" data-ring="friends" title="Track friends">🤝</button></div><div class="pet-hit hit" aria-label="Jimo: click for the palette, drag to move"></div></div>
+</div>
+<div id="app" class="app">
+  <header class="bar" id="dragbar">
+    <div class="brand"><span class="dot" id="feeddot"></span> Jimo <span class="brain" id="braintag">…</span><span class="minisay" id="minisay"></span></div>
+    <div class="controls">
+      <button id="btn-sleep" class="icon" title="Sleep / wake">😴</button>
+      <label class="switch" title="On / off"><input type="checkbox" id="power" checked><span></span></label>
+      <button id="btn-free" class="icon" title="Free mode: just Jimo on the screen">◌</button>
+      <button id="btn-settings" class="icon gear" title="Settings">⚙</button>
+      <button id="btn-history" class="icon" title="Feed history (everything Jimo said)">≡</button>
+      <button id="btn-mini" class="icon" title="Minimize to a bar (click again to restore)">▁</button>
+      <button id="btn-close" class="icon hidden" title="Hide">✕</button>
+    </div>
+  </header>
+
+  <section class="evo" id="evo">
+    <span class="stagename" id="stagename">Ovo</span><span class="lvl" id="lvl">lv 1</span>
+    <i class="xpbar"><b id="xpbar"></b></i><span class="xp" id="xptext">0 xp</span>
+  </section>
+
+  <section class="stage">
+    <div class="speech"><div id="bubble" class="bubble hidden"></div></div>
+    <canvas id="pet" width="320" height="170"></canvas>
+    <div class="needs" id="needs">
+      <div class="need" data-need="hunger"><span>🍖</span><i><b></b></i></div>
+      <div class="need" data-need="thirst"><span>💧</span><i><b></b></i></div>
+      <div class="need" data-need="fatigue"><span>😴</span><i><b></b></i></div>
+      <div class="need" data-need="boredom"><span>🎮</span><i><b></b></i></div>
+    </div>
+  </section>
+
+  <button class="fold" id="fold" title="Fold / unfold the trench bars, the modes and the CA box"><i></i></button>
+  <section class="pulsebar" id="pulsebar" title="Trench pulse: 5m meme volume, trending breadth, launches per minute, SOL 24h">
+    <span class="plabel">Trenches</span><i><b id="pulsefill"></b></i><span class="pval" id="pulseval">…</span>
+  </section>
+  <section class="thermo" id="thermo" title="Click for the chart">
+    <div class="trow">
+      <span class="plabel">Volume</span>
+      <div class="tube"><div class="ticks"><i></i><i></i><i></i><i></i><i></i></div><b id="thermofill"></b><span class="bulb"></span></div>
+      <span class="pval" id="thermoval">…</span>
+    </div>
+    <div class="twhy" id="thermowhy"></div>
+  </section>
+
+  <nav class="modes" id="modes" title="The call switch: Jimo calls confluence only in the tiers that are on. None on = no calls.">
+    <button data-mode="modeTrencher" title="On the curve, or bonded under $50k">Trench</button>
+    <button data-mode="modeMidcap" title="Bonded, $50k to $1M">Mid</button>
+    <button data-mode="modeLargecap" title="Above $1M">Large</button>
+  </nav>
+  <section class="input">
+    <input id="ca" placeholder="Paste a CA, I scan it…" spellcheck="false">
+    <button id="btn-analyze">Scan</button>
+  </section>
+
+  <nav class="tabs">
+    <button class="tab on" data-tab="feed">Pulse</button>
+    <button class="tab" data-tab="advice">Advice</button>
+    <button class="tab" data-tab="profile">Profile</button>
+  </nav>
+
+  <section class="feed hidden" id="settings">
+    <div class="box" id="settings-list"><div class="muted">loading…</div></div>
+  </section>
+
+  <aside class="live" id="live"><div class="livehead"><span>History</span><span class="muted">click a line: copy the CA</span><button id="btn-history-close" class="icon" title="Close">✕</button></div><div class="lines" id="live-lines"></div></aside>
+  <section class="feed" id="feed"></section>
+
+  <section class="feed hidden" id="advice">
+    <div class="box chat">
+      <div id="chat-log" class="chatlog"><div class="muted">Ask me: "why SKIP on the last one?", "what meta is hot?", "where do I bleed most?"</div></div>
+      <div class="row"><input id="chat-in" placeholder="Talk to Jimo…"><button id="btn-ask">Send</button><button id="btn-brief" title="Session briefing">Briefing</button></div>
+    </div>
+    <div class="box" id="metas-box"><div class="muted">Narrative radar: empty so far.</div></div>
+    <div class="box" id="advice-list"><div class="muted">No trades of yours yet.</div></div>
+  </section>
+
+  <section class="feed hidden" id="profile">
+    <div class="box">
+      <div class="row"><label>Owner</label><input id="owner-name" maxlength="24" placeholder="your name"><button id="btn-name">Save</button></div>
+      <div class="row"><label>Jimo ID</label><code id="owner-id">…</code><button id="btn-copy-id" title="Copy">CA</button></div>
+      <div class="row"><label>Born</label><span id="owner-born">…</span></div>
+      <div class="wallets">
+        <div class="row"><label>Wallets</label><input id="wallet-addr" placeholder="Solana address (read-only)" spellcheck="false"><input id="wallet-label" placeholder="label" maxlength="24" class="short"><button id="btn-wallet-add">+</button></div>
+        <div id="wallet-list" class="muted">No wallets. Add yours so Jimo can follow your real trades.</div>
+      </div>
+      <div class="statgrid" id="stats"></div>
+      <div class="row wrap">
+        <button id="btn-export">Export (public, for battles)</button>
+        <button id="btn-backup">Full backup</button>
+      </div>
+      <div class="row wrap">
+        <label class="filebtn">Import Jimo<input type="file" id="file-import" accept=".json,.jimo.json"></label>
+        <label class="filebtn">Battle against…<input type="file" id="file-duel" accept=".json,.jimo.json"></label>
+      </div>
+      <div id="duel-result" class="muted"></div>
+      <div class="row wrap eyes"><label>Eyes</label><span class="muted" id="eyes-stat"></span></div>
+      <div class="row wrap eyes"><label>Scout</label><span class="muted" id="scout-stat">off</span></div>
+    </div>
+    <div class="box book">
+      <div class="row"><label>Wallet book</label><span class="muted" id="book-stat">…</span></div>
+      <div class="row"><label>Memory</label><span id="memory-stat" class="muted" title="What each playbook call did once the market spoke, learned at every final grade">…</span></div>
+      <div class="row"><label>Traders</label><button id="btn-preset" title="Create wallet-preset.csv from your tracker import (once) and show where it is">Preset CSV</button><button id="btn-preset-reload" title="Reload the preset now">Reload</button><button id="btn-judgment" title="Write wallet-judgment.json now">Judgment</button><span id="preset-stat" class="muted">…</span></div>
+      <div class="row"><input id="book-addr" placeholder="wallet address" spellcheck="false"><input id="book-name" placeholder="name / KOL" maxlength="24" class="short"></div>
+      <div class="row"><input id="book-tags" placeholder="tags: kol smart farmer bundler sniper insider dev cabal whale bot" spellcheck="false"><button id="btn-book-add">Save</button></div>
+      <div class="row"><input id="book-note" placeholder="note, e.g. huge PnL but farms his followers" maxlength="80"></div>
+      <div class="row wrap"><label class="filebtn">Import list (JSON / CSV)<input type="file" id="file-book" accept=".json,.csv,.txt"></label><span class="muted">CSV: address, name, tags (;), note, twitter</span></div>
+      <div class="row"><label>Discovered</label><span id="disc-stat" class="muted" title="Wallet Discovery: the wallets Jimo judged on the tokens you watched. Excess = how far it beat the other buyers of the same token 15 min after its buys. Turn it off in ⚙.">…</span></div>
+      <div id="disc-list" class="muted"></div>
+      <div id="book-list" class="muted">…</div>
+    </div>
+  </section>
+
+  <footer class="status" id="status">connecting…</footer>
+  <div class="grip" id="grip" title="Drag to resize the window"></div>
+</div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

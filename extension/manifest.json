@@ -1,0 +1,60 @@
+{
+  "manifest_version": 3,
+  "name": "Jimo copilot \u2014 eyes on the trenches",
+  "version": "0.3.0",
+  "description": "Jimo lives in the corner of your Axiom / GMGN / Padre tab, reads the Pulse / Trenches straight off the screen (no API), tags every card with its call and tells you whether the token under your mouse is worth an ape.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://axiom.trade/*",
+    "https://*.axiom.trade/*",
+    "https://gmgn.ai/*",
+    "https://*.gmgn.ai/*",
+    "https://trade.padre.gg/*",
+    "https://*.padre.gg/*",
+    "http://127.0.0.1:8787/*",
+    "http://localhost:8787/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://axiom.trade/*",
+        "https://*.axiom.trade/*",
+        "https://gmgn.ai/*",
+        "https://*.gmgn.ai/*",
+        "https://trade.padre.gg/*",
+        "https://*.padre.gg/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "content.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "widget.html",
+        "widget.js"
+      ],
+      "matches": [
+        "https://axiom.trade/*",
+        "https://*.axiom.trade/*",
+        "https://gmgn.ai/*",
+        "https://*.gmgn.ai/*",
+        "https://trade.padre.gg/*",
+        "https://*.padre.gg/*"
+      ]
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Jimo: show / hide"
+  }
+}

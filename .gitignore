@@ -1,0 +1,8 @@
+node_modules/
+.venv-*/
+/engine/
+.env
+dist/
+*.log
+__pycache__/
+.playwright-cli/

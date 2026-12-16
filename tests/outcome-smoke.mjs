@@ -1,0 +1,24 @@
+// A verdict graded right now against the live market: the full lesson path without the wait.
+process.env.JIMO_HORIZONS = "0.02,0.04";
+if (!process.env.JIMO_TEST) process.env.JIMO_HOME = (await import("node:fs")).mkdtempSync((await import("node:path")).join((await import("node:os")).tmpdir(), "jimo-outcome-smoke-"));
+const { createBrain } = await import("../core/brain/index.js");
+const { World } = await import("../core/life/index.js");
+const { Scanner } = await import("../core/scan/pipeline.js");
+const { Outcomes } = await import("../core/trades/outcomes.js");
+const { dexscreener } = await import("../core/scan/market.js");
+const events = [];
+const emit = (type, data) => { events.push(type); if (["lesson", "outcome", "say"].includes(type)) console.log(type, JSON.stringify(data).slice(0, 220)); };
+const world = new World({ emit, log: () => {} });
+const brain = await createBrain(() => {});
+world.attach(brain);
+const scanner = new Scanner({ brain, life: world, emit, log: console.log });
+const outcomes = new Outcomes({ brain, life: world, scanner, emit, log: console.log });
+const list = await dexscreener.getJson(dexscreener.DEX + "/token-profiles/latest/v1", 5000);
+const p = list.find(x => x.chainId === "solana");
+const record = scanner.submit({ mint: p.tokenAddress, feed: "axiom", description: p.description });
+await new Promise(r => { const i = setInterval(() => { if (record.done) { clearInterval(i); r(); } }, 200); });
+console.log("verdict", record.verdict.label, "price", record.priceAtVerdict, "obs", record.obs.length);
+outcomes.track(record);
+await new Promise(r => setTimeout(r, 4000));
+console.log("stats", outcomes.stats, "streak", world.streakWindow, "events", events.filter(e => e === "lesson").length ? "lesson emitted" : "no lesson");
+await brain.close(); process.exit(0);

@@ -1,0 +1,112 @@
+.jimo-badge { display: inline-block; margin-left: 6px; padding: 1px 6px; border-radius: 6px; font: 700 10px/16px ui-sans-serif, system-ui, sans-serif; letter-spacing: .3px; color: #10091f; vertical-align: middle; cursor: default; pointer-events: auto; }
+.jimo-badge.ape { background: #14F195; }
+.jimo-badge.ape_small { background: #7ef0c2; }
+.jimo-badge.watch { background: #f5c542; }
+.jimo-badge.skip { background: #ff5c7a; color: #fff; }
+.jimo-badge:not(.final) { opacity: .7; }
+.jimo-badge.ph-dip { box-shadow: 0 0 0 1px #9945FF inset; }
+.jimo-badge.ph-dead, .jimo-badge.ph-distribution { opacity: .55; }
+.jimo-badge::after { content: attr(data-phase); margin-left: 4px; font-weight: 500; opacity: .75; text-transform: lowercase; }
+.jimo-badge:not([data-phase])::after { content: none; }
+
+#jimo-widget { position: fixed; right: 12px; bottom: 12px; width: 340px; height: 480px; z-index: 2147483646; display: flex; flex-direction: column; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,.5); background: rgba(16,12,28,.96); border: 1px solid rgba(255,255,255,.1); }
+#jimo-widget.hidden { display: none; }
+#jimo-widget.dragging { opacity: .85; }
+#jimo-widget .jimo-handle { display: flex; align-items: center; gap: 8px; height: 26px; padding: 0 10px; background: linear-gradient(90deg, #9945FF, #14F195); color: #10091f; font: 700 12px/26px ui-sans-serif, system-ui, sans-serif; cursor: grab; user-select: none; }
+#jimo-widget .jimo-title { flex: 1; }
+#jimo-widget .jimo-min, #jimo-widget .jimo-x { cursor: pointer; padding: 0 4px; opacity: .8; }
+#jimo-widget .jimo-min:hover, #jimo-widget .jimo-x:hover { opacity: 1; }
+#jimo-widget iframe { border: 0; flex: 1; width: 100%; background: transparent; }
+#jimo-widget .jimo-bubble { display: none; }
+#jimo-widget.min { width: 52px; height: 52px; border-radius: 50%; background: linear-gradient(135deg, #9945FF, #14F195); border: 0; }
+#jimo-widget.min .jimo-handle, #jimo-widget.min iframe { display: none; }
+#jimo-widget.min .jimo-bubble { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; font-size: 24px; cursor: pointer; }
+
+#jimo-tip { position: fixed; z-index: 2147483647; pointer-events: none; min-width: 180px; max-width: 290px; padding: 7px 10px; border-radius: 10px; background: rgba(14, 10, 26, .96); color: #ece8f6; font: 12px/1.3 ui-sans-serif, system-ui, sans-serif; box-shadow: 0 6px 24px rgba(0,0,0,.45); border: 1px solid rgba(255,255,255,.12); transition: opacity .12s; }
+#jimo-tip.hidden { opacity: 0; }
+#jimo-tip .badge { display: inline-block; padding: 2px 7px; border-radius: 6px; font-weight: 800; font-size: 11px; color: #10091f; letter-spacing: .3px; }
+#jimo-tip.ape .badge { background: #14F195; } #jimo-tip.ape_small .badge { background: #7ef0c2; } #jimo-tip.watch .badge { background: #f5c542; } #jimo-tip.skip .badge { background: #ff5c7a; color: #fff; }
+#jimo-tip .conf { color: #9a93b3; font-size: 11px; margin-left: 4px; }
+#jimo-tip .stages { display: inline-flex; gap: 3px; margin-left: 6px; vertical-align: middle; }
+#jimo-tip .stages i { width: 6px; height: 6px; border-radius: 50%; background: rgba(255,255,255,.15); display: inline-block; }
+#jimo-tip .stages i.on { background: #14F195; }
+#jimo-tip .why { margin-top: 4px; color: #cfc9e3; font-size: 11px; }
+#jimo-tip .entry { margin-top: 4px; color: #ece8f6; font-size: 11px; }
+#jimo-tip .entry b { color: #14F195; }
+#jimo-tip .plan { color: #9a93b3; font-size: 10.5px; margin-top: 2px; }
+#jimo-tip .say { margin-top: 5px; font-style: italic; color: #ece8f6; font-size: 11.5px; border-top: 1px solid rgba(255,255,255,.1); padding-top: 4px; white-space: pre-wrap; }
+#jimo-tip .say b { font-style: normal; font-weight: 700; color: #fff; }
+#jimo-tip.wait { color: #cfc9e3; }
+#jimo-tip .dots i { display: inline-block; width: 4px; height: 4px; margin-left: 3px; border-radius: 50%; background: #9945FF; animation: jimo-dot 1s infinite; }
+#jimo-tip .dots i:nth-child(2) { animation-delay: .2s; } #jimo-tip .dots i:nth-child(3) { animation-delay: .4s; }
+@keyframes jimo-dot { 0%, 80%, 100% { opacity: .2; } 40% { opacity: 1; } }
+
+/* free mode: the frame holds only the sprite; the speech lives in the page next to it */
+#jimo-widget.free { width: 290px; height: 170px; right: 14px; bottom: 86px; background: transparent; border: 0; box-shadow: none; border-radius: 0; overflow: visible; }   /* born above the sites' bottom bars; the owner drags it anywhere */
+#jimo-widget.free .jimo-handle { display: none; }
+#jimo-widget.free iframe { background: transparent; }
+#jimo-widget .jimo-drag { display: none; }
+#jimo-widget.free .jimo-drag { display: block; position: absolute; right: 0; bottom: 0; width: 272px; height: 146px; cursor: grab; touch-action: none; }
+#jimo-widget.free .jimo-drag:active { cursor: grabbing; }
+#jimo-say { position: fixed; z-index: 2147483647; max-width: 290px; min-width: 170px; background: rgba(20,16,32,.97); color: #ece8f6; border: 1px solid rgba(255,255,255,.14); border-radius: 12px; padding: 8px 10px 10px; font: 11.5px/1.35 ui-sans-serif, system-ui, sans-serif; box-shadow: 0 10px 30px rgba(0,0,0,.5); opacity: 0; transform: translateY(6px); transition: opacity .18s, transform .18s; pointer-events: none; }
+#jimo-say.on { opacity: 1; transform: none; pointer-events: auto; }
+#jimo-say::after { content: ""; position: absolute; right: 78px; bottom: -7px; width: 12px; height: 12px; background: rgba(20,16,32,.97); border-right: 1px solid rgba(255,255,255,.14); border-bottom: 1px solid rgba(255,255,255,.14); transform: rotate(45deg); }
+#jimo-say .k { display: inline-block; font-size: 9.5px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; padding: 2px 6px; border-radius: 5px; margin-bottom: 5px; color: #10091f; background: #cfc9e3; }
+#jimo-say.p1 .k { background: #ff5c7a; color: #fff; } #jimo-say.p2 .k { background: #14f195; } #jimo-say.p3 .k { background: #9945ff; color: #fff; } #jimo-say.p4 .k { background: #f5c542; }
+#jimo-say .txt b { font-weight: 700; } #jimo-say .txt .tl { margin: 1px 0; }
+#jimo-say .acts { display: flex; gap: 5px; margin-top: 6px; }
+#jimo-say .acts button { font: 600 11px/1 ui-sans-serif, system-ui, sans-serif; padding: 5px 7px; border-radius: 6px; border: 1px solid rgba(255,255,255,.14); background: rgba(255,255,255,.06); color: #ece8f6; cursor: pointer; }
+#jimo-say .acts button:hover { background: rgba(255,255,255,.14); }
+#jimo-say .q { position: absolute; top: -8px; right: -8px; font-size: 10px; line-height: 18px; min-width: 18px; text-align: center; border-radius: 9px; background: #9945ff; color: #fff; display: none; }
+#jimo-say .q.on { display: block; }
+#jimo-say .jimo-fbar { position: absolute; left: 10px; right: 10px; bottom: 3px; height: 2px; background: rgba(255,255,255,.12); border-radius: 2px; overflow: hidden; }
+#jimo-say .jimo-fbar i { display: block; height: 100%; background: #14f195; transform-origin: left; }
+#jimo-say.on .jimo-fbar i { animation: jimo-drain var(--stay, 6s) linear forwards; }
+#jimo-say:hover .jimo-fbar i { animation-play-state: paused; }
+@keyframes jimo-drain { from { transform: scaleX(1); } to { transform: scaleX(0); } }
+
+/* the Jimo look in the page bubble: violet glass, neon rim, game buttons */
+#jimo-say { background: linear-gradient(160deg, rgba(40,20,76,.97), rgba(22,12,44,.98)); border: 1px solid rgba(153,69,255,.55); border-radius: 16px; box-shadow: 0 12px 34px rgba(0,0,0,.5), 0 0 20px rgba(153,69,255,.22); padding: 9px 11px 11px; font: 600 12.5px/1.4 "Nunito", "Segoe UI Variable Text", "Segoe UI", ui-sans-serif, system-ui, sans-serif; color: #f3efff; }
+#jimo-say::after { background: rgb(23,13,46); border-color: rgba(153,69,255,.55); }
+#jimo-say .k { font: 700 10.5px/1 "Fredoka", "Segoe UI Variable Display", "Segoe UI", ui-sans-serif, system-ui, sans-serif; letter-spacing: .06em; padding: 4px 8px; border-radius: 8px; }
+#jimo-say .acts { gap: 6px; margin-top: 8px; }
+#jimo-say .acts button { font: 600 12px/1 "Fredoka", "Segoe UI", ui-sans-serif, system-ui, sans-serif; padding: 6px 10px; border-radius: 11px; border: 0; color: #10091f; background: linear-gradient(180deg, #d9c6ff, #b78cff); box-shadow: 0 3px 0 #6d2fd0, 0 4px 10px rgba(0,0,0,.35); }
+#jimo-say .acts button:active { transform: translateY(2px); box-shadow: 0 1px 0 #6d2fd0; }
+#jimo-say .q { background: linear-gradient(180deg, #14F195, #0fc97a); color: #10091f; font-weight: 700; }
+#jimo-say .jimo-fbar i { background: linear-gradient(90deg, #14F195, #9945FF); }
+
+#jimo-say .acts button { white-space: nowrap; }
+
+#jimo-say .jimo-fbar { pointer-events: none; height: 2px; }
+
+/* the alert card in the page bubble (the same look as the app's) */
+#jimo-say .acard { display: grid; gap: 5px; }
+#jimo-say .acard .ah { font: 700 13px/1.25 "Fredoka", "Nunito", system-ui, sans-serif; color: #fff; }
+#jimo-say .acard .ah .sym { color: #14F195; }
+#jimo-say .acard .ab { display: inline-block; font: 700 8.5px/14px system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; padding: 0 6px; border-radius: 6px; background: rgba(255,255,255,.12); color: #cfc9e3; }
+#jimo-say .acard .ab.confirmed { background: rgba(255,92,122,.22); color: #ff8fa5; }
+#jimo-say .acard .ab.likely { background: rgba(245,197,66,.2); color: #f5c542; }
+#jimo-say .acard .as { display: flex; flex-wrap: wrap; gap: 5px; }
+#jimo-say .acard .st { display: inline-flex; align-items: baseline; gap: 5px; padding: 3px 8px; border-radius: 9px; background: rgba(0,0,0,.28); border: 1px solid rgba(255,255,255,.1); }
+#jimo-say .acard .st i { font: 600 9.5px/1 ui-monospace, Consolas, monospace; font-style: normal; text-transform: uppercase; letter-spacing: .06em; color: #a79ec4; }
+#jimo-say .acard .st b { font: 700 13px/1 "Fredoka", system-ui, sans-serif; color: #fff; font-variant-numeric: tabular-nums; }
+#jimo-say .acard .st.r { border-color: rgba(255,92,122,.55); background: rgba(255,92,122,.14); } #jimo-say .acard .st.r b { color: #ff5c7a; }
+#jimo-say .acard .st.y { border-color: rgba(245,197,66,.5); background: rgba(245,197,66,.12); } #jimo-say .acard .st.y b { color: #f5c542; }
+#jimo-say .acard .st.g { border-color: rgba(20,241,149,.45); background: rgba(20,241,149,.1); } #jimo-say .acard .st.g b { color: #14F195; }
+#jimo-say .acard .al { font: 600 11.5px/1.3 system-ui, sans-serif; color: #cfc9e3; }
+
+/* the card, tighter; wallets as copy chips (the same as the app's) */
+#jimo-say .acard { gap: 4px; }
+#jimo-say .acard .ah { font: 800 11.5px/1.3 "Nunito", system-ui, sans-serif; }
+#jimo-say .acard .ab { font-size: 8px; line-height: 13px; padding: 0 5px; }
+#jimo-say .acard .as { gap: 4px; align-items: center; }
+#jimo-say .acard .st { gap: 4px; padding: 1px 6px; border-radius: 7px; }
+#jimo-say .acard .st i { font-size: 8.5px; }
+#jimo-say .acard .st b { font-size: 11px; }
+#jimo-say .acard .al { font-size: 10.5px; color: #b9b2d3; }
+#jimo-say .wl { display: inline-block; font: 700 10.5px/1.35 ui-monospace, Consolas, monospace; color: #d9c6ff; background: rgba(153,69,255,.16); border: 1px solid rgba(198,155,255,.35); border-radius: 6px; padding: 0 5px; cursor: copy; white-space: nowrap; }
+#jimo-say .wl:hover { background: rgba(153,69,255,.32); color: #fff; }
+/* the rug, and a tracked friend's move (cyan, the top of all lines) */
+#jimo-say.p0 .k { background: #ff2d55; color: #fff; }
+#jimo-say.friend { border-color: rgba(54,214,255,.75) !important; box-shadow: 0 12px 34px rgba(0,0,0,.5), 0 0 22px rgba(54,214,255,.45) !important; }
+#jimo-say.friend .k { background: #36d6ff; color: #10091f; }

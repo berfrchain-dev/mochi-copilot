@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Jimo hardscan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&family=Chakra+Petch:wght@600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<style>
+  html, body { height: 100%; margin: 0; background: transparent; overflow: hidden; }
+  /* the card fills its own window; the header drags the window, the corner grip resizes it */
+  #card.fhard { position: absolute; inset: 4px; width: auto; max-height: none; display: flex; flex-direction: column; overflow: hidden; }
+  #card .hh { -webkit-app-region: drag; cursor: grab; user-select: none; }
+  #card .hh button { -webkit-app-region: no-drag; }
+  #card .hbody { flex: 1; overflow: auto; min-height: 0; }
+  #card .hbody::-webkit-scrollbar { width: 7px; } #card .hbody::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #9945FF, #6d2fd0); border-radius: 8px; }
+  #card .hlock { border: 0; background: transparent; cursor: pointer; font-size: 13px; opacity: .85; }
+  #card .hlock.on { opacity: 1; }
+  #grip { position: absolute; right: 6px; bottom: 6px; width: 16px; height: 16px; cursor: nwse-resize; background: linear-gradient(135deg, transparent 50%, rgba(190,150,255,.7) 50%); border-radius: 0 0 10px 0; }
+</style>
+</head>
+<body>
+<div id="card" class="fhard"><div class="hh"><span class="ht">🧪 Hardscan</span></div></div>
+<div id="grip" title="Drag to resize"></div>
+<script type="module" src="js/card.js"></script>
+</body>
+</html>

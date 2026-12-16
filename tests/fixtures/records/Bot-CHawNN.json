@@ -1,0 +1,730 @@
+{
+ "token": {
+  "mint": "CHawNNAdYdzipEdiRDq3LFimhext5Z6g6zdohD1dACdx",
+  "feed": "axiom",
+  "description": "xAi's new AI.",
+  "feeds": [
+   "axiom"
+  ],
+  "socials": {
+   "twitter": "https://x.com/esotericpigeon/status/2108054070246216023?s=20",
+   "website": "https://x.com/bot"
+  },
+  "creator": "gVDXhoGbePACvSqN7CZBtQXFW9eyJwsgudPEwSydAkx",
+  "name": "Grok Bot",
+  "symbol": "Bot",
+  "image": "https://cdn.dexscreener.com/cms/images/NAYf9frIzpDj7vMj?width=800&height=800&quality=95&format=auto",
+  "launchpad": "pump.fun",
+  "platform": "pumpfun"
+ },
+ "stage": 2,
+ "verdicts": [
+  {
+   "action": "skip",
+   "label": "SKIP",
+   "confidence": 0.2979336950007604,
+   "apeMass": 0.38521219272571816,
+   "policy": [
+    0.2979336950007604,
+    0.22603347173925953,
+    0.22705160133565505,
+    0.24898123192432517
+   ],
+   "recall": {
+    "lasting": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "fresh": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "refused": false,
+   "source": "engine",
+   "reasons": [
+    "meta: ai",
+    "no description"
+   ],
+   "stage": 0
+  },
+  {
+   "action": "skip",
+   "label": "SKIP",
+   "confidence": 0.3730288540548965,
+   "apeMass": 0.3347698231660202,
+   "policy": [
+    0.3730288540548965,
+    0.20844655397192008,
+    0.20938692201790837,
+    0.2091376699552752
+   ],
+   "recall": {
+    "lasting": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "fresh": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "refused": false,
+   "source": "engine",
+   "reasons": [
+    "playbook: WATCH · launch 2m · conviction 57",
+    "narrative alive",
+    "tier: trencher",
+    "meta: ai",
+    "no description",
+    "paired in SPCX on pump.fun",
+    "volume: too early",
+    "5m: 218 buys / 151 sells",
+    "dev minted 720 tokens, 156 graduated",
+    "chain read still running",
+    "mcap $47k",
+    "liq $17k",
+    "5m +7.68%"
+   ],
+   "stage": 1
+  },
+  {
+   "action": "skip",
+   "label": "SKIP",
+   "confidence": 0.44210147558020985,
+   "apeMass": 0.30095307266637505,
+   "policy": [
+    0.44210147558020985,
+    0.18173574993328015,
+    0.18802425455033733,
+    0.18813851993617267
+   ],
+   "recall": {
+    "lasting": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "fresh": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "refused": false,
+   "source": "engine",
+   "reasons": [
+    "playbook: WATCH · launch 2m · conviction 63",
+    "narrative alive",
+    "volume organic 82",
+    "tier: trencher",
+    "meta: ai",
+    "no description",
+    "paired in SPCX on pump.fun",
+    "volume organic 82",
+    "fees now 0.0233 SOL / 97 tx: 84% pay priority or tip",
+    "mature: launch metrics are history, holder map rules",
+    "495 holders (on-chain)",
+    "5m: 218 buys / 151 sells",
+    "dev minted 720 tokens, 156 graduated",
+    "top10 31% (pool 19%)"
+   ],
+   "stage": 2
+  }
+ ],
+ "priority": 4,
+ "quiet": false,
+ "narrative": {
+  "score": 0.6400000000000001,
+  "meta": "ai",
+  "flags": {
+   "copycat": false,
+   "derivative": false,
+   "spammy": false,
+   "lowEffort": true,
+   "thesis": false,
+   "mismatch": false
+  },
+  "reasons": [
+   "meta: ai",
+   "no description"
+  ]
+ },
+ "verdict": {
+  "action": "skip",
+  "label": "SKIP",
+  "confidence": 0.44210147558020985,
+  "apeMass": 0.30095307266637505,
+  "policy": [
+   0.44210147558020985,
+   0.18173574993328015,
+   0.18802425455033733,
+   0.18813851993617267
+  ],
+  "recall": {
+   "lasting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "fresh": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "refused": false,
+  "source": "engine",
+  "reasons": [
+   "playbook: WATCH · launch 2m · conviction 63",
+   "narrative alive",
+   "volume organic 82",
+   "tier: trencher",
+   "meta: ai",
+   "no description",
+   "paired in SPCX on pump.fun",
+   "volume organic 82",
+   "fees now 0.0233 SOL / 97 tx: 84% pay priority or tip",
+   "mature: launch metrics are history, holder map rules",
+   "495 holders (on-chain)",
+   "5m: 218 buys / 151 sells",
+   "dev minted 720 tokens, 156 graduated",
+   "top10 31% (pool 19%)"
+  ],
+  "stage": 2
+ },
+ "waveInfo": {
+  "count": 1,
+  "role": "alone",
+  "runner": null,
+  "first": null,
+  "clones": []
+ },
+ "jup": {
+  "ok": true,
+  "mint": "CHawNNAdYdzipEdiRDq3LFimhext5Z6g6zdohD1dACdx",
+  "name": "Grok Bot",
+  "symbol": "Bot",
+  "icon": "https://metadata.j7tracker.io/m/sJQ4p0PhmG-img",
+  "holders": 482,
+  "mcapUsd": 53551.518793542265,
+  "liquidityUsd": 8679.486693182742,
+  "priceUsd": 0.0000542098984542321,
+  "dev": "gVDXhoGbePACvSqN7CZBtQXFW9eyJwsgudPEwSydAkx",
+  "devMints": 720,
+  "devMigrations": 156,
+  "mintAuthorityDisabled": true,
+  "freezeAuthorityDisabled": true,
+  "topHoldersPct": 25.00363618842012,
+  "launchpad": "pump.fun",
+  "tokenProgram": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "tags": [
+   "unknown",
+   "token-2022"
+  ],
+  "organicScore": 0,
+  "organicLabel": "low",
+  "twitter": "https://x.com/esotericpigeon/status/2108054070246216023?s=20",
+  "website": "https://x.com/bot",
+  "flow5m": {
+   "buys": 754,
+   "sells": 472,
+   "traders": 426,
+   "netBuyers": 248,
+   "holderChange": 197.53086419753086,
+   "buyVolume": 35061.11519764989,
+   "sellVolume": 32529.854080514215,
+   "priceChange": 51.02368300777454
+  },
+  "flow1h": {
+   "buys": 1142,
+   "sells": 774,
+   "traders": 553,
+   "netBuyers": 328,
+   "priceChange": 708.1045604471348
+  },
+  "day": {
+   "priceChange": 708.1045604471348,
+   "holderChange": 5255.555555555556,
+   "volumeUsd": 106423.71269240764,
+   "traders": 553,
+   "netBuyers": 328
+  },
+  "verified": false
+ },
+ "jupStale": true,
+ "wave": 1,
+ "priceAtVerdict": 0.00004728,
+ "mcapAtVerdict": 47286,
+ "chain": {
+  "ok": true,
+  "rpc": "private",
+  "mintRenounced": true,
+  "freezeRevoked": true,
+  "supply": 987854991.810293,
+  "decimals": 6,
+  "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "tokenMetadata": {
+   "name": "Grok Bot",
+   "symbol": "Bot",
+   "uri": "https://metadata.j7tracker.io/m/sJQ4p0PhmG"
+  },
+  "top10Pct": 41.06453288776226,
+  "topHolderPct": 17.569011192517785,
+  "poolPct": 0,
+  "reachedCreation": false,
+  "txCount": 2008,
+  "firstSeen": 1791434243000,
+  "busy": true,
+  "sampleWindow": "now",
+  "sampled": 97,
+  "noise": 0,
+  "fees": {
+   "window": "now",
+   "sol": 0.0233,
+   "perTx": 0.00024024977319587627,
+   "payingPct": 84,
+   "tipPct": 6,
+   "volumeSol": 24.34,
+   "perVolumePct": 0.1,
+   "sampled": 97
+  },
+  "recentBuyers": 29,
+  "recentBuyRatio": 0.44594594594594594,
+  "lpSafe": true
+ },
+ "market": {
+  "ok": true,
+  "listed": true,
+  "dexId": "pumpswap",
+  "pairAddress": "GKKecsPJFbqD1i17quDJ6MUMWayBz97JxtgHJrLxQU85",
+  "url": "https://dexscreener.com/solana/gkkecspjfbqd1i17qudj6mumwaybz97jxtghjrlxqu85",
+  "quoteSymbol": "SPCX",
+  "quoteAddress": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+  "name": "Grok Bot",
+  "symbol": "Bot",
+  "priceUsd": 0.00004728,
+  "priceNative": 2.817e-7,
+  "mcapUsd": 47286,
+  "liquidityUsd": 17222.22,
+  "volume5mUsd": 17353.6,
+  "volume1hUsd": 17353.6,
+  "volume6hUsd": 17353.6,
+  "volume24hUsd": 17353.6,
+  "change5mPct": 7.68,
+  "change1hPct": 7.68,
+  "change6hPct": 7.68,
+  "change24hPct": 7.68,
+  "buys5m": 218,
+  "sells5m": 151,
+  "buys1h": 218,
+  "sells1h": 151,
+  "buys24h": 218,
+  "sells24h": 151,
+  "ageSeconds": 111.751,
+  "holders": 495,
+  "socials": {
+   "twitter": "https://x.com/esotericpigeon/status/2108054070246216023?s=20"
+  },
+  "imageUrl": "https://cdn.dexscreener.com/cms/images/NAYf9frIzpDj7vMj?width=800&height=800&quality=95&format=auto"
+ },
+ "rug": {
+  "ok": true,
+  "score": 1,
+  "scoreNormalised": 1,
+  "lpLockedPct": 100,
+  "risks": [],
+  "danger": [],
+  "creator": "2iLU8nv4hUMTRdSZVkK5WRLgYDwZuok5nvoJei3ivK62",
+  "creatorBalanceSol": 0,
+  "creatorTokens": null,
+  "holders": 732,
+  "insiders": 0,
+  "rugged": false,
+  "topHolders": [
+   {
+    "address": "CgDi2Y3jDJS8JmV7BuhDiTunpL6FFJzaMZ1nvM8n6m7c",
+    "owner": "GKKecsPJFbqD1i17quDJ6MUMWayBz97JxtgHJrLxQU85",
+    "pct": 19.13845378656152,
+    "insider": false
+   },
+   {
+    "address": "J3NyxPfy4A2xN6x5ktrWGVuaS5SM9bfB8UnLNDNEnw5J",
+    "owner": "HMNwWeYm2U29oBJ9Htvyqv8dENks8R2jJo18WnRfCHHZ",
+    "pct": 3.594349301893565,
+    "insider": false
+   },
+   {
+    "address": "D4w5vziLqSdteU5VSn2LFUM7YVtreCYALcw5bEbsY4NP",
+    "owner": "8FE8iX3cgrc5x6eXgar2YJ7EAhASk4ymcbRh5oe1W65A",
+    "pct": 3.1670721226889498,
+    "insider": false
+   },
+   {
+    "address": "DTxPSDNNbUCce3zsnkwFEtBz4ezttHSpm1V7MvXAMrG3",
+    "owner": "GgDAijkjPdaXNdiPQyqKZuTDE6DeTXSYxrfvCjBorZst",
+    "pct": 3.0221827910283308,
+    "insider": false
+   },
+   {
+    "address": "2rFT5EkmMfWH4wwnVYpG3Nj8Q9jVWS4eZr9m1KXhiTes",
+    "owner": "CKB1XYgbEmfEE3FJev7gFwEVtoqEvmsX6GhnbuFvuN5d",
+    "pct": 2.904976649140013,
+    "insider": false
+   },
+   {
+    "address": "3SXscCU6ThE3aGHe5VMhAAGWW8CPQBv1KkY8maD5Jx9r",
+    "owner": "7XUAo3ugnHFtUgUamYB2rxhXPDCgz8zSbTausvriAs3p",
+    "pct": 2.598913493565999,
+    "insider": false
+   },
+   {
+    "address": "GUXgyH6wFpJYu8XqvvRjpgSrf93nYZ8DAMUXktQJbL52",
+    "owner": "HTYho9ioTJcS4Dymi57HB65RBFu549gjyQ7kncfkknti",
+    "pct": 2.301406823575573,
+    "insider": false
+   },
+   {
+    "address": "EoCUoLuVr1saEMJbNqJYUf2tPbsdqototh2zjVZwatEa",
+    "owner": "EpZiTvEcQ5w2R52HyVVDu9oqq2SPZ55FqnoQdaNc6W9D",
+    "pct": 2.2634521054462544,
+    "insider": false
+   },
+   {
+    "address": "9X19PxSsh4Mxz9yMB3mfkVP7vZ1VBVNw85hPb81p74GU",
+    "owner": "BAk7jy4pPS9u4tBsbGWVJstrbami8UuxQtRktVFnfx9k",
+    "pct": 1.9998935572737317,
+    "insider": false
+   },
+   {
+    "address": "5VVFZ1Ehee8buPt4FQJKZREYUh6NGyoCWBjfNvxYZmQt",
+    "owner": "DzEUWpzQKDJkzqVaqJtCepUcfBwyLVbZ8BmkuZmJqwg8",
+    "pct": 1.643274850632066,
+    "insider": false
+   },
+   {
+    "address": "yw24Ez688jwDzTZFu98V94N91GEr7kngBCnuEhWFm2b",
+    "owner": "DQEuA1XbLZPaqX2RMkvMAGvvpZsxohJiRSqszSVXDpa4",
+    "pct": 1.319600181528705,
+    "insider": false
+   },
+   {
+    "address": "DXfS6TvkckPgNicr4c481eGhkP7pBEtXaHZ9ZeNQXiYR",
+    "owner": "62uPYHMMUyst3djFtSrSw5HX4HvGdVgU4FLe5RHdA513",
+    "pct": 1.3123789644194739,
+    "insider": false
+   },
+   {
+    "address": "9RHnzHFXaeUA8CNFkXxHhTNigfE3NA9b7JDHos7eQQP7",
+    "owner": "BMpC7DXCPCw21gMQR1uGgk62BCvS2G6mXfm1dV15HCLu",
+    "pct": 1.2264050906138029,
+    "insider": false
+   },
+   {
+    "address": "Bqy1hrYFrwvsQZXub5RWMHe3jZR3mYjmsC9pwuCVgbvz",
+    "owner": "FTw1TTrLs13cyBVLcjrFcq9YYGr2q3zzsjQnM8gGMsYd",
+    "pct": 1.1311365596305907,
+    "insider": false
+   },
+   {
+    "address": "8NS4K422KC7iZc1hfFhm1t7N3SxifGR8Ug5tmNq8LPZV",
+    "owner": "HcWuk19tbByWWwRsk4MzHSi1pFtdSSZaDx98ukRPTQpZ",
+    "pct": 1.1281886373181635,
+    "insider": false
+   },
+   {
+    "address": "9k1PxKzNGacJ4bsWXZ6w4KVZEuAQatyodXK2Gb8PWJPx",
+    "owner": "G2183s761D6BH9LNTgaWebgM2Gxb6SCvxwxLVLGW7usP",
+    "pct": 1.1135802069719702,
+    "insider": false
+   },
+   {
+    "address": "5evr2AZDo1rKdPwmivsCYLWMAkmDrfRnBgpf4jhvKMJB",
+    "owner": "Aiyyf5j3J6HjyFajEzxuGKw7LjdpiApzMsvz7J4qHAhK",
+    "pct": 1.0468728993119256,
+    "insider": false
+   },
+   {
+    "address": "CUeW4dvnYJmvpSvBkdakSeVaahdJbefCAsdpC9iU8z5h",
+    "owner": "DuJ7PVfMtNyfGhhW7s58Nj1Fm9qn7EHWtkTLTM7v9Y38",
+    "pct": 1.0384218529291958,
+    "insider": false
+   },
+   {
+    "address": "9wjwukF1d6mjT3yz2XaKxA236VWgReCdbcWqWN2Do4c7",
+    "owner": "5PbdkK8cEk1Cc6JsAnWjrrs3a3oSYvotayxsur5Aqa1s",
+    "pct": 0.9816180807251718,
+    "insider": false
+   },
+   {
+    "address": "VyHVYooTMCxQuVXShr37dXkub2yY9B2p2nkfwEdCkNW",
+    "owner": "E4K6EQRuMNaPnsJAFM6eGxiEBagyQUMkJSLCVKpW7djK",
+    "pct": 0.975391981103375,
+    "insider": false
+   }
+  ],
+  "insiderNetworks": null,
+  "knownAccounts": {
+   "2iLU8nv4hUMTRdSZVkK5WRLgYDwZuok5nvoJei3ivK62": {
+    "name": "Creator",
+    "type": "CREATOR"
+   },
+   "5cLK8gNkNKNhMXDZ1uJ3vgiGZWPM1SdVL6qwquJBxMCc": {
+    "name": "Printr Stake Pool",
+    "type": "LOCKER"
+   },
+   "8FDy9ELxJtDYC8WYoJGCXucL4CRdz3qoqkfLUBptbVFL": {
+    "name": "Pump Fun",
+    "type": "AMM"
+   },
+   "Bwwmd5MUuReHNAmpp1FZmBET9HrcTLM8DifkKFVfw35C": {
+    "name": "Pump Fun",
+    "type": "AMM"
+   },
+   "GKKecsPJFbqD1i17quDJ6MUMWayBz97JxtgHJrLxQU85": {
+    "name": "Pump Fun AMM",
+    "type": "AMM"
+   },
+   "H8g2j19MSfkPyb2S59LWTdHvTdKXsZH1KptF64h7whor": {
+    "name": "Pump Fun AMM",
+    "type": "AMM"
+   },
+   "HDS4tHrvqaDkFXcbYQNTvHd7KCfVcWUxUzwAa2nGQ4QQ": {
+    "name": "Pump Fun AMM",
+    "type": "AMM"
+   }
+  },
+  "launchpad": "pump_fun",
+  "liquidityUsd": 18224.67005030549
+ },
+ "organic": {
+  "score": 0.824180705724583,
+  "label": "organic",
+  "riskPlay": false,
+  "notes": [],
+  "parts": [
+   [
+    "buy share 5m",
+    58
+   ],
+   [
+    "distinct wallets now",
+    60
+   ],
+   [
+    "fees paid",
+    100
+   ],
+   [
+    "insider wallets",
+    100
+   ]
+  ],
+  "traders5m": null,
+  "netBuyers5m": null
+ },
+ "entry": {
+  "mcZone": {
+   "lo": 35465,
+   "hi": 40193,
+   "what": "pullback zone"
+  },
+  "zoneText": "pullback zone $35k-$40k mc",
+  "chart": null,
+  "chartPhase": "launch",
+  "lore": {
+   "text": "xAi's new AI.",
+   "score": 51
+  },
+  "whyLine": "minutes old, the first buyers have not shown their hand",
+  "flipLine": "2 graded wallets in early, bundle under 15%, half the tape paying fees, holders climbing · pullback zone $35k-$40k mc",
+  "headline": "WATCH · launch 2m · 63",
+  "phase": "launch",
+  "call": "WATCH",
+  "size": "none",
+  "tier": "trencher",
+  "bonded": true,
+  "established": false,
+  "held": false,
+  "rr": null,
+  "site": null,
+  "research": null,
+  "conviction": 0.63,
+  "evidence": 1,
+  "confluence": 0,
+  "good": 0,
+  "bad": 0,
+  "names": [],
+  "edge": {
+   "narrative": 0.64,
+   "volume": 0.82,
+   "fees": 0.84,
+   "structure": 0.41,
+   "demand": 0.59,
+   "people": 0.5
+  },
+  "why": [
+   "narrative alive",
+   "volume organic 82",
+   "84% pay to get in"
+  ],
+  "risks": [],
+  "stop": [],
+  "plan": null,
+  "dipFrom": null,
+  "ageMin": 2
+ },
+ "gmgn": {
+  "ok": false,
+  "error": "no key"
+ },
+ "liveHolders": {
+  "holders": 495,
+  "accounts": 752,
+  "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "source": "on-chain"
+ },
+ "dev": {
+  "ok": true,
+  "creator": "gVDXhoGbePACvSqN7CZBtQXFW9eyJwsgudPEwSydAkx",
+  "balanceSol": 23.895448764,
+  "txCount": 300,
+  "exhausted": false,
+  "oldestSeenAt": 1791431052000,
+  "newestAt": 1791435033000,
+  "ageDays": null,
+  "activeDays": 0.046938923611111114,
+  "sampled": 18,
+  "launchesInSample": 0,
+  "launchRate": 0
+ },
+ "osint": {
+  "website": {
+   "ok": false,
+   "has": false
+  },
+  "twitter": {
+   "ok": true,
+   "has": true,
+   "handle": "esotericpigeon",
+   "tweet": "2108054070246216023",
+   "name": "Esoteric",
+   "exists": true,
+   "followers": 8134,
+   "verified": null,
+   "ageDays": 554,
+   "tweets": 5814,
+   "aged": true,
+   "followed": true,
+   "handleMatches": false,
+   "farmed": false,
+   "notes": [
+    "deployed off a tweet"
+   ]
+  },
+  "github": {
+   "ok": false,
+   "has": false
+  }
+ },
+ "holders": {
+  "ok": true,
+  "mature": true,
+  "poolPct": 19.13845378656152,
+  "top10Pct": 30.68840881581996,
+  "topHolderPct": 4.445066252389093,
+  "insiderTopPct": 0,
+  "devInTop": false,
+  "topHolders": [
+   {
+    "owner": "HMNwWeYm2U29oBJ9Htvyqv8dENks8R2jJo18WnRfCHHZ",
+    "pct": 4.4,
+    "insider": false,
+    "early": false,
+    "dev": false
+   },
+   {
+    "owner": "8FE8iX3cgrc5x6eXgar2YJ7EAhASk4ymcbRh5oe1W65A",
+    "pct": 3.9,
+    "insider": false,
+    "early": false,
+    "dev": false
+   },
+   {
+    "owner": "GgDAijkjPdaXNdiPQyqKZuTDE6DeTXSYxrfvCjBorZst",
+    "pct": 3.7,
+    "insider": false,
+    "early": false,
+    "dev": false
+   },
+   {
+    "owner": "CKB1XYgbEmfEE3FJev7gFwEVtoqEvmsX6GhnbuFvuN5d",
+    "pct": 3.6,
+    "insider": false,
+    "early": false,
+    "dev": false
+   },
+   {
+    "owner": "7XUAo3ugnHFtUgUamYB2rxhXPDCgz8zSbTausvriAs3p",
+    "pct": 3.2,
+    "insider": false,
+    "early": false,
+    "dev": false
+   },
+   {
+    "owner": "HTYho9ioTJcS4Dymi57HB65RBFu549gjyQ7kncfkknti",
+    "pct": 2.8,
+    "insider": false,
+    "early": false,
+    "dev": false
+   },
+   {
+    "owner": "EpZiTvEcQ5w2R52HyVVDu9oqq2SPZ55FqnoQdaNc6W9D",
+    "pct": 2.8,
+    "insider": false,
+    "early": false,
+    "dev": false
+   },
+   {
+    "owner": "BAk7jy4pPS9u4tBsbGWVJstrbami8UuxQtRktVFnfx9k",
+    "pct": 2.5,
+    "insider": false,
+    "early": false,
+    "dev": false
+   },
+   {
+    "owner": "DzEUWpzQKDJkzqVaqJtCepUcfBwyLVbZ8BmkuZmJqwg8",
+    "pct": 2,
+    "insider": false,
+    "early": false,
+    "dev": false
+   },
+   {
+    "owner": "DQEuA1XbLZPaqX2RMkvMAGvvpZsxohJiRSqszSVXDpa4",
+    "pct": 1.6,
+    "insider": false,
+    "early": false,
+    "dev": false
+   }
+  ],
+  "clusters": {
+   "count": 0,
+   "wallets": 0,
+   "supplyPct": null,
+   "soldPct": null
+  }
+ },
+ "done": true
+}
